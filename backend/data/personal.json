@@ -1,0 +1,137 @@
+{
+  "personal_info": {
+    "name": "Abhinash Kumar",
+    "title": "Computer Science Engineering Student",
+    "email": "abhinash.in.07@gmail.com",
+    "phone": "+91 7479614749",
+    "location": "India",
+
+    "portfolio": "https://abhinash07.vercel.app/",
+    "github": "https://github.com/Abhinash447",
+    "linkedin": "https://linkedin.com/in/abhinashkumar447",
+    "leetcode": "https://leetcode.com/u/Abhinash_4749/",
+
+    "professional_summary": "Second-year Computer Science Engineering undergraduate specializing in full-stack web development (MERN stack) and Data Structures & Algorithms. Built and deployed 4 full-stack applications using JavaScript, React.js, Node.js, Express.js, MongoDB, and RESTful APIs. Solved 450+ Data Structures and Algorithms problems on LeetCode, with strong expertise in C++ problem-solving, Trees, Graphs, Dynamic Programming, and core problem-solving patterns. Seeking Software Engineering or Full-Stack Development internship opportunities.",
+
+    "primary_specialization": [
+      "Full Stack Web Development",
+      "MERN Stack Development",
+      "Backend Development",
+      "Data Structures and Algorithms"
+    ],
+
+    "career_interests": [
+      "Software Engineering",
+      "Full Stack Development",
+      "Backend Engineering",
+      "Problem Solving"
+    ],
+
+    "education": [
+      {
+        "degree": "Bachelor of Technology (B.Tech)",
+        "field": "Computer Science and Engineering",
+        "institution": "K L Deemed to be University",
+        "location": "Vijayawada, Andhra Pradesh, India",
+        "start_year": 2025,
+        "graduation_year": 2029,
+        "status": "Currently Pursuing",
+        "current_year": "Second Year",
+        "cgpa": "8.7/10",
+        "academic_grade": "8.7/10",
+
+        "description": "Currently pursuing a Bachelor of Technology in Computer Science and Engineering at K L Deemed to be University, Vijayawada. Developing a strong foundation in programming, computer science fundamentals, Data Structures and Algorithms, and full-stack web development.",
+
+        "relevant_coursework": [
+          "Data Structures and Algorithms",
+          "Object-Oriented Programming",
+          "Operating Systems",
+          "Computer Science Fundamentals",
+          "Database Management",
+          "Software Development"
+        ],
+
+        "academic_highlights": [
+          "Maintaining a CGPA of 8.7/10.",
+          "Strengthening programming and problem-solving skills.",
+          "Practicing Data Structures and Algorithms using C++.",
+          "Building full-stack web development projects alongside academics."
+        ]
+      }
+    ],
+
+    "technical_skills": {
+      "programming_languages": ["C", "C++", "Python", "JavaScript"],
+
+      "frontend": [
+        "HTML5",
+        "CSS3",
+        "JavaScript ES6+",
+        "React.js",
+        "Tailwind CSS",
+        "Bootstrap",
+        "Responsive Web Development"
+      ],
+
+      "backend": [
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "CRUD Operations",
+        "Authentication",
+        "JWT",
+        "Cookies",
+        "Authorization",
+        "Protected Routes"
+      ],
+
+      "databases": ["MongoDB", "Mongoose"],
+
+      "developer_tools": ["Git", "GitHub", "VS Code", "Cloudinary", "Render"],
+
+      "computer_science": [
+        "Data Structures and Algorithms",
+        "Object-Oriented Programming",
+        "Operating Systems"
+      ]
+    },
+
+    "achievements": [
+      {
+        "title": "450+ DSA Problems Solved",
+        "platform": "LeetCode",
+        "description": "Solved more than 450 Data Structures and Algorithms problems using C++, covering Trees, Graphs, Dynamic Programming, and core problem-solving patterns.",
+        "link": "https://leetcode.com/u/Abhinash_4749/"
+      },
+      {
+        "title": "Full Stack Application Development",
+        "description": "Independently developed and deployed multiple full-stack web applications using modern frontend and backend technologies."
+      },
+      {
+        "title": "Strong Problem-Solving Foundation",
+        "description": "Developed strong algorithmic problem-solving skills using C++, focusing on data structures, optimization, and common problem-solving patterns."
+      }
+    ],
+
+    "professional_links": {
+      "github": "https://github.com/Abhinash447",
+      "linkedin": "https://linkedin.com/in/abhinashkumar447",
+      "leetcode": "https://leetcode.com/u/Abhinash_4749/"
+    },
+
+    "internship_preferences": {
+      "seeking_opportunities": true,
+      "preferred_roles": [
+        "Software Engineering Intern",
+        "Full Stack Developer Intern",
+        "Backend Developer Intern"
+      ],
+      "interests": [
+        "Software Engineering",
+        "Full Stack Development",
+        "Backend Development",
+        "Problem Solving"
+      ]
+    }
+  }
+}

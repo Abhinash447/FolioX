@@ -1,0 +1,45 @@
+{
+  "skills": {
+    "programming_languages": [
+      {
+        "name": "JavaScript",
+        "used_in": [
+          "Linkly",
+          "BytePluse",
+          "WanderLust",
+          "Zerodha Clone",
+          "Finnn Track"
+        ]
+      },
+      {
+        "name": "C++",
+        "used_for": ["Data Structures and Algorithms"]
+      }
+    ],
+
+    "frontend": ["React", "React.js", "HTML5", "CSS3", "Tailwind CSS", "EJS"],
+
+    "backend": ["Node.js", "Express.js", "REST APIs"],
+
+    "databases": ["MongoDB", "Mongoose", "PostgreSQL", "LocalStorage"],
+
+    "authentication": [
+      "JWT",
+      "HTTP-only Cookies",
+      "Session-based Authentication",
+      "Route Authorization Middleware"
+    ],
+
+    "cloud_and_services": ["Cloudinary", "Vercel", "Render", "Netlify"],
+
+    "other_technologies": ["Leaflet", "Base62 Encoding"],
+
+    "problem_solving": {
+      "platform": "LeetCode",
+      "problems_solved": "450+",
+      "primary_language": "C++"
+    },
+
+    "skill_evidence": "Skills are based on technologies listed in the supplied project descriptions. Proficiency levels and years of experience have not been independently specified."
+  }
+}

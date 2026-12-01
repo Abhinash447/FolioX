@@ -1,0 +1,388 @@
+[
+
+  {
+    "id": "linkly",
+    "aliases": [
+      "linkly",
+      "url shortener",
+      "link shortener"
+    ],
+    "name": "Linkly",
+    "tagline": "URL Shortener & Real-Time Analytics Platform",
+    "type": "Personal Project",
+    "timeline": "Personal Project (2026)",
+    "links": {
+      "github": "https://github.com/Abhinash447/Linkly",
+      "live": "https://trylinklygo.vercel.app/"
+    },
+    "techStack": [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "CSS3"
+    ],
+    "overview": {
+      "what": "Linkly is a full-stack URL shortening platform that converts long URLs into compact, shareable links.",
+      "solution": "It combines short-link generation with detailed click analytics: URL redirection, click tracking, and a dashboard showing total click counts, country-wise statistics, and daily activity.",
+      "howBuilt": "React frontend, Node.js and Express backend, PostgreSQL database. It focuses on efficient URL management and reliable click tracking."
+    },
+    "keyFeatures": [
+      "Base62-based short URL generation with collision protection",
+      "HTTP and HTTPS URL validation before creation",
+      "Automatic redirection using unique short codes",
+      "PostgreSQL-backed URL storage and click-event tracking",
+      "Transactional click tracking to maintain consistent analytics",
+      "Interactive dashboard for managing shortened URLs",
+      "Responsive React-based user interface"
+    ],
+    "technologyExplanations": {
+      "postgresql": {
+        "source": "derived",
+        "answer": "Linkly needs persistent storage for both URLs and click events, and it relies on transactional database operations to keep click counts consistent during redirects. PostgreSQL provides that persistent, transactional storage."
+      },
+      "react": {
+        "source": "derived",
+        "answer": "React powers the responsive frontend and the interactive dashboard for managing shortened URLs."
+      },
+      "nodeExpress": {
+        "source": "derived",
+        "answer": "Node.js and Express.js form the backend that handles URL creation, validation, redirection, and click tracking."
+      }
+    },
+    "technicalExplanations": {
+      "base62": {
+        "source": "derived",
+        "answer": "Base62 encodes a number using 62 characters: a-z, A-Z and 0-9. Linkly uses it to generate short codes, so long URLs become compact, URL-safe links. Collision protection ensures each short code is unique."
+      },
+      "transactionalClickTracking": {
+        "source": "derived",
+        "answer": "On each redirect, the click event is recorded and the click count updated inside a database transaction, so the analytics stay consistent."
+      },
+      "urlValidation": {
+        "source": "derived",
+        "answer": "Only valid HTTP and HTTPS URLs are accepted before a short link is created."
+      }
+    },
+    "useCases": {
+      "source": "derived",
+      "items": [
+        "Turning long URLs into compact, shareable links.",
+        "Tracking how a shared link performs through total click counts.",
+        "Understanding where clicks come from using country-wise statistics.",
+        "Monitoring link activity over time using daily activity data.",
+        "Managing all shortened URLs from one dashboard."
+      ]
+    },
+    "technicalChallenges": {
+      "source": "derived",
+      "items": [
+        {
+          "challenge": "Generating unique short codes",
+          "detail": "Base62 short codes needed collision protection so two URLs never share a code."
+        },
+        {
+          "challenge": "Keeping click analytics consistent",
+          "detail": "Click counts had to stay accurate during redirects, which is why transactional database operations are used."
+        }
+      ],
+      "hardestChallenge": null
+    },
+    "architecture": {
+      "source": "derived",
+      "layers": {
+        "frontend": "React (JavaScript, CSS3) - responsive UI and dashboard",
+        "backend": "Node.js + Express.js - validation, short-code generation, redirection, click tracking",
+        "database": "PostgreSQL - persistent storage of URLs and click events"
+      },
+      "flow": [
+        "1. User submits a long URL in the React interface.",
+        "2. The backend validates that it is an HTTP or HTTPS URL.",
+        "3. A unique Base62 short code is generated with collision protection and stored in PostgreSQL.",
+        "4. The user gets a compact, shareable short link.",
+        "5. When someone opens the short link, the backend finds the original URL by its short code and redirects automatically.",
+        "6. The click event is recorded in PostgreSQL using a transactional operation so counts stay consistent.",
+        "7. The dashboard shows total clicks, country-wise statistics, and daily activity."
+      ]
+    },
+    "potentialImprovements": null,
+    "liveDemo": {
+      "url": "https://trylinklygo.vercel.app/",
+      "github": "https://github.com/Abhinash447/Linkly",
+      "demoVideo": null
+    }
+  },
+
+  {
+    "id": "bytepluse",
+    "aliases": [
+      "bytepluse",
+      "byte pluse",
+      "interview experience"
+    ],
+    "name": "BytePluse",
+    "tagline": "Interview Experience Sharing Platform",
+    "type": "Full-stack MERN project",
+    "timeline": "3 Weeks (September 2026)",
+    "links": {
+      "github": "https://github.com/Abhinash447/BytePluse",
+      "live": "https://byte-pluse.vercel.app"
+    },
+    "techStack": [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "Cloudinary",
+      "Tailwind CSS",
+      "Vercel",
+      "Render"
+    ],
+    "overview": {
+      "what": "BytePluse is a full-stack MERN platform for sharing and discovering real interview experiences.",
+      "solution": "Users publish detailed, round-wise interview experiences with questions, preparation strategies, and tips, and interact through likes, comments, bookmarks, follows, and notifications. It gives developers and students a centralized place to explore structured interview experiences.",
+      "howBuilt": "Secure authentication, resource ownership authorization, social interactions, profile management, notifications, and cloud-based image uploads."
+    },
+    "keyFeatures": [
+      "JWT authentication with HTTP-only cookies and protected routes",
+      "Create, edit, delete, and explore detailed interview experiences",
+      "Round-wise questions, topics, preparation strategies, and interview tips",
+      "Likes, comments, bookmarks, follow/following, and notifications",
+      "Public and private user profiles with Cloudinary profile image uploads",
+      "Production deployment with React on Vercel and Express API on Render"
+    ],
+    "technologyExplanations": {
+      "jwt": {
+        "source": "derived",
+        "answer": "JWT authentication with HTTP-only cookies secures the app, and protected routes plus resource ownership authorization control who can edit or delete content."
+      },
+      "cloudinary": {
+        "source": "derived",
+        "answer": "Cloudinary handles cloud-based profile image uploads."
+      },
+      "deployment": {
+        "source": "derived",
+        "answer": "The React frontend is deployed on Vercel and the Express API on Render."
+      }
+    },
+    "architecture": {
+      "source": "derived",
+      "layers": {
+        "frontend": "React.js + Tailwind CSS (Vercel)",
+        "backend": "Node.js + Express.js API (Render) with JWT auth",
+        "database": "MongoDB via Mongoose",
+        "storage": "Cloudinary for profile images"
+      }
+    },
+    "useCases": {
+      "source": "derived",
+      "items": [
+        "Developers and students reading real, round-wise interview experiences.",
+        "Candidates sharing questions, preparation strategies, and tips.",
+        "Building a community through likes, comments, bookmarks, and follows."
+      ]
+    },
+    "technicalChallenges": {
+      "items": null,
+      "hardestChallenge": null
+    },
+    "potentialImprovements": null,
+    "liveDemo": {
+      "url": "https://byte-pluse.vercel.app",
+      "github": "https://github.com/Abhinash447/BytePluse"
+    }
+  },
+
+  {
+    "id": "wanderlust",
+    "aliases": [
+      "wanderlust",
+      "wander lust",
+      "travel",
+      "property listing"
+    ],
+    "name": "WanderLust",
+    "tagline": "Full-Stack Travel & Property Listing Platform",
+    "type": "Full-stack project",
+    "timeline": "3 Weeks (March 2026)",
+    "links": {
+      "github": "https://github.com/Abhinash447",
+      "live": "https://wanderlust-demo.onrender.com"
+    },
+    "techStack": [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "REST APIs",
+      "HTML5",
+      "CSS3",
+      "EJS",
+      "Leaflet",
+      "Cloudinary"
+    ],
+    "overview": {
+      "what": "WanderLust is a full-stack travel and accommodation platform where users discover, create, edit, and manage property listings.",
+      "solution": "A web application for travelers to list, review, and discover accommodation options worldwide, with review and rating management, Cloudinary image uploads, and interactive Leaflet maps with location-based geocoding.",
+      "howBuilt": "Node.js, Express.js, MongoDB, EJS, and JavaScript, with a focus on responsive UI, secure backend architecture, and smooth user experience. The backend follows RESTful design principles with secure session authentication."
+    },
+    "keyFeatures": [
+      "Full CRUD functionality for listings and customer reviews",
+      "Session-based authentication & route authorization middleware",
+      "Persistent data handling using MongoDB & Mongoose ORM models",
+      "Interactive maps using Leaflet with location-based geocoding",
+      "Cloudinary-based image uploads",
+      "Hosted and deployed on Render cloud platform"
+    ],
+    "technologyExplanations": {},
+    "architecture": {
+      "source": "derived",
+      "layers": {
+        "frontend": "EJS templates, HTML5, CSS3, JavaScript, Leaflet maps",
+        "backend": "Node.js + Express.js (RESTful design, session auth, authorization middleware)",
+        "database": "MongoDB via Mongoose models",
+        "storage": "Cloudinary for images",
+        "hosting": "Render"
+      }
+    },
+    "useCases": {
+      "source": "derived",
+      "items": [
+        "Travelers listing, reviewing, and discovering accommodation options worldwide."
+      ]
+    },
+    "technicalChallenges": {
+      "items": null,
+      "hardestChallenge": null
+    },
+    "potentialImprovements": null,
+    "liveDemo": {
+      "url": "https://wanderlust-demo.onrender.com",
+      "github": "https://github.com/Abhinash447"
+    }
+  },
+
+  {
+    "id": "zerodha-clone",
+    "aliases": [
+      "zerodha",
+      "zerodha clone",
+      "trading platform"
+    ],
+    "name": "Zerodha Clone",
+    "tagline": "Full-Stack Trading & Portfolio Platform",
+    "type": "Full-stack project",
+    "timeline": "2 Weeks (February 2026)",
+    "links": {
+      "github": "https://github.com/Abhinash447",
+      "live": "https://zerodha-clone-demo.onrender.com"
+    },
+    "techStack": [
+      "React.js",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "REST APIs"
+    ],
+    "overview": {
+      "what": "A trading platform inspired by Zerodha, with separate trading and portfolio management interfaces and dynamic stock buy/sell workflows.",
+      "solution": "A replica of India's leading stock trading platform that simulates real-time stock purchasing, dynamic portfolio adjustments, and order book tracking using modular React frontend components.",
+      "howBuilt": "Reusable React components integrated with custom Express.js APIs and MongoDB persistence."
+    },
+    "keyFeatures": [
+      "Interactive dashboard for order placement and holdings management",
+      "Reusable React components integrated with custom Express.js APIs",
+      "Robust state management and MongoDB backend persistence"
+    ],
+    "technologyExplanations": {},
+    "architecture": {
+      "source": "derived",
+      "layers": {
+        "frontend": "React.js - modular, reusable components (trading + portfolio interfaces)",
+        "backend": "Node.js + Express.js custom REST APIs",
+        "database": "MongoDB via Mongoose"
+      }
+    },
+    "useCases": {
+      "source": "derived",
+      "items": [
+        "Simulating stock buy/sell workflows, holdings management, and order tracking."
+      ]
+    },
+    "technicalChallenges": {
+      "items": null,
+      "hardestChallenge": null
+    },
+    "potentialImprovements": null,
+    "liveDemo": {
+      "url": "https://zerodha-clone-demo.onrender.com",
+      "github": "https://github.com/Abhinash447"
+    }
+  },
+
+  {
+    "id": "finntrack",
+    "aliases": [
+      "finnn track",
+      "finntrack",
+      "finn track",
+      "expense tracker",
+      "finance tracker"
+    ],
+    "name": "Finnn Track",
+    "tagline": "Personal Finance & Expense Tracker",
+    "type": "Frontend project",
+    "timeline": "1 Week (January 2026)",
+    "links": {
+      "github": "https://github.com/Abhinash447",
+      "live": "https://finntrack.netlify.app"
+    },
+    "techStack": ["HTML5", "CSS3", "JavaScript", "LocalStorage"],
+    "overview": {
+      "what": "A responsive web application for managing personal finances by recording income, expenses, and transaction history.",
+      "solution": "It gives users an organized interface to track financial activity and keep records across browser sessions, with a focus on simplicity and ease of use. Built with clean DOM manipulation and local persistence, with no third-party database needed.",
+      "howBuilt": "HTML5, CSS3, and JavaScript, with LocalStorage for persistence."
+    },
+    "keyFeatures": [
+      "Zero-latency LocalStorage transaction persistence",
+      "Dynamic summary calculation for income vs expense balances",
+      "Responsive layout optimized across desktop and mobile devices"
+    ],
+    "technologyExplanations": {
+      "localStorage": {
+        "source": "derived",
+        "answer": "LocalStorage keeps transactions in the browser across sessions, so no third-party database is needed."
+      }
+    },
+    "architecture": {
+      "source": "derived",
+      "layers": {
+        "frontend": "HTML5, CSS3, vanilla JavaScript with DOM manipulation",
+        "storage": "Browser LocalStorage (no backend)",
+        "hosting": "Netlify"
+      }
+    },
+    "useCases": {
+      "source": "derived",
+      "items": [
+        "Recording income and expenses, reviewing transaction history, and checking income vs expense balance."
+      ]
+    },
+    "technicalChallenges": {
+      "items": null,
+      "hardestChallenge": null
+    },
+    "potentialImprovements": null,
+    "liveDemo": {
+      "url": "https://finntrack.netlify.app",
+      "github": "https://github.com/Abhinash447"
+    }
+  }
+
+]

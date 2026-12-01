@@ -1,0 +1,58 @@
+# ---------- Environment variables / secrets ----------
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# ---------- Python ----------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# NOTE: keep these committed -> .python-version, pyproject.toml, uv.lock
+
+# ---------- Node / Vite (frontend) ----------
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+.eslintcache
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- Editors / OS ----------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---------- Optional: generated data (uncomment if needed) ----------
+# data/*.db
+# data/*.sqlite
+# data/vectorstore/
+# data/embeddings/
