@@ -16,9 +16,15 @@ if not groq_api_key:
 
 app = FastAPI(title="FolioX API")
 
+origins = [
+    o.strip().rstrip("/")
+    for o in os.getenv("FRONTEND_URL", "http://localhost:5173").split(",")
+    if o.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
