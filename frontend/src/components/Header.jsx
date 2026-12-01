@@ -5,7 +5,7 @@ export default function Header({ onClear, theme, onToggleTheme }) {
     <header className="topbar">
       <div className="brand">
         <div className="brand-icon">
-          <Layers size={23} />
+          <img src="/portfolio.png" alt="FolioX Logo" />
         </div>
 
         <div>
