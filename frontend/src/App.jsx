@@ -6,7 +6,7 @@ import ChatMessage from "./components/ChatMessage";
 import ChatInput from "./components/ChatInput";
 import SuggestedQuestions from "./components/SuggestedQuestions";
 
-const API_URL = `${import.meta.env.VITE_API_URL?.replace(/\/$/, "")}/chat`;
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
 
 const welcomeMessage = {
   role: "assistant",
